@@ -5,3 +5,5 @@ __pycache__/
 .ipynb_checkpoints/
 ML/models/
 ML/reports/
+__pycache__/
+*/__pycache__/

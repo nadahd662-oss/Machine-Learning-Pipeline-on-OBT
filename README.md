@@ -40,7 +40,7 @@ Machine Learning Pipeline on OBT/
   ML/
     machine_learning.ipynb
     ml_pipeline.py
-    models.py
+    model_building.py
     reports.py
     models/
       ridge_regression_price_model.pkl
@@ -79,7 +79,7 @@ It runs the full workflow automatically:
 - evaluates both models
 - exports trained models
 
-### `ML/models.py`
+### `ML/model_building.py`
 
 Contains reusable model-building functions:
 

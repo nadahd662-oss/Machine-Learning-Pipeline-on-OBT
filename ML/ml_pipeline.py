@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 from sklearn.model_selection import train_test_split
 from sqlalchemy import create_engine
 
-from models import build_logistic_regression_model, build_ridge_regression_model
+from model_building import build_logistic_regression_model, build_ridge_regression_model
 from reports import evaluate_classification_model, evaluate_regression_model
 
 
